@@ -1,0 +1,36 @@
+h1 {
+    color: #e30e0e;
+    font-size: 50px;
+    /*text-shadow has 3 arguments:
+        horizontal offset: how far the shadow should move
+        vertical offset: how far shadow should go from top to bottom
+        blurr:
+        color
+        form, table use box-shadow; text shadow for text
+    */
+    text-shadow: 8px 8px 8px gray;
+}
+button {
+    background-color: #e30e0e;
+    color: white;
+/*    size change, interfere with the value for width and height */
+    width: 150px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: 60px;
+    border-radius: 10px;
+/*    margin vs padding
+      allow to create space
+      margin- space outside
+      padding- space created inside eg a button
+*/
+}
+
+h2{
+    color: #e30e0e;
+}
+
+img{
+    width: 400px;
+    height: 300px;
+}

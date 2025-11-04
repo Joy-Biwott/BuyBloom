@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page - BuyBloom</title>
+    <link rel="stylesheet" href="./css/register.css">
+</head>
+<body>
+    <form action="">
+        <legend>Create An Account</legend>
+        <br><br>
+        <label for="fname">FirstName:</label>
+        <input type="text" placeholder="Enter your firstname" id="fname" required>
+        <br><br>
+        <label for="surname">Surname:</label>
+        <input type="text" placeholder="Enter your surname" id="surname" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Enter your email" id="email" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" placeholder="Enter your password" id="password" required>
+        <br><br>
+        <label for="conf-password">Confirm Password</label>
+        <input type="password" placeholder="confirm your password" id="conf-password" required>
+        <br><br>
+        <label for="yob">Birthday:</label>
+        <input type="date" id="yob" required>
+        <br><br>
+        <label for="dt">Date and Time:</label>
+        <input type="datetime-local" id="dt" required>
+        <br><br>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" placeholder="e.g 0700000000" id="phone" required>
+        <br><br>
+        <label for="file">Attach CV / Resume: </label>
+        <input type="file" id="file" required>
+        <br><br>
+        <label for="yos">Year of Study: </label>
+        <select name="" id="yos">
+            <option value="" disabled>---Select---</option>
+            <option value="1st">1st Year</option>
+            <option value="2nd">2nd Year</option>
+            <option value="3rd">3rd Year</option>
+            <option value="4th">4th Year</option>
+            <option value="5th">5th Year</option>
+            <option value="6th">6th Year</option>
+        </select>
+        <br><br>
+        <p>Choose your favorite footbal team</p>
+        <input type="radio" id="arsenal" name="team">
+        <label for="arsenal">Arsenal</label>
+        <br><br>
+        <input type="radio" id="chelsea" name="team">
+        <label for="chelsea">Chelsea</label>
+        <br><br>
+        <input type="radio" id="liverpool" name="team">
+        <label for="liverpool">Liverpool</label>
+        <br><br>
+        <p>Select programming langages:</p>
+        <!-- in checkbox you can select any number of choices -->
+        <input type="checkbox" name="java" id="java">
+        <label for="java">Java</label> <br>
+        
+        <input type="checkbox" name="python" id="python">
+        <label for="python">Python</label> <br>
+        
+        <input type="checkbox" name="csharp" id="csharp">
+        <label for="csharp">C#</label> <br>
+        
+        <input type="checkbox" name="javascript" id="javascript">
+        <label for="javascript">JavaScript</label> <br><br>
+
+        <label for="message">Describe yourself</label> <br>
+        <textarea name="" id="message" cols="30" rows="10"></textarea> <br><br>
+
+        <input type="checkbox" id="tnc" required>
+        <label for="tnc">I agree to the terms and conditions</label>
+        <br><br>
+
+        <!-- types of buttons
+        submit, reset, button 
+        -->
+        <input type="submit" value="Register now">
+    </form>
+</body>
+</html>

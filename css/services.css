@@ -1,0 +1,66 @@
+h1{
+    text-align: center;
+    font-size: 50px;
+
+}
+
+#heading1{
+    text-align: center;
+    color: rgb(255, 0, 0);
+
+}
+
+#heading2{
+    text-align: center;
+    color: rgb(0, 0, 255);
+
+}
+
+.paragraph{
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#vip {
+    background-color: antiquewhite;
+    display: flex;
+    margin: 80px;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+#vip img{
+    margin-right: 40px;
+    border-radius: 200px;
+}
+
+#vip :hover{
+    background-color: rgb(148, 220, 240);
+    color: white;
+}
+
+#shipping{
+    background-color: rgb(240, 223, 148);
+    display: flex;
+    margin: 80px;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+/* #mydiv {
+
+} */
+/*  */
+#car-ride-services {
+    display: flex;
+    justify-content: center;
+}
+
+#taxi {
+    margin-right: 40px;
+}
+
+#economy {
+    margin-right: 40px;
+}
